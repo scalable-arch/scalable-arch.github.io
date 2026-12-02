@@ -9,6 +9,6 @@ tier: M
 category: Reliability
 select: n
 url_paper: 
-url_ppt: 
+url_ppt: https://github.com/user-attachments/files/35754314/ATS26_Memory_ECC_for_AI3.pptx
 url_github:
 ---
